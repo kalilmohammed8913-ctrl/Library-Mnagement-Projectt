@@ -1,0 +1,64 @@
+*{
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+
+body{
+
+    margin:0;
+    background:#f4f6f9;
+
+}
+
+
+
+/* Mobile Responsive */
+
+
+@media(max-width:600px){
+
+
+.container{
+
+    width:95% !important;
+
+}
+
+
+
+table{
+
+    font-size:12px;
+
+}
+
+
+
+.card h1{
+
+    font-size:30px;
+
+}
+
+
+
+.btn{
+
+    font-size:14px;
+
+    padding:12px;
+
+}
+
+
+.navbar{
+
+    flex-direction:column;
+
+    gap:10px;
+
+}
+
+
+}
